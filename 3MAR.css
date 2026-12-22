@@ -139,3 +139,74 @@ body {
 #img5:checked ~ .final-link {
     display: block;
 }
+
+@media screen and (max-width: 1100px) {
+    
+    body {
+        background-size : 84vw;
+    }
+
+    .이미지1 {
+        width: 63vw;
+    }
+    
+    .이미지5 {
+        width: 28vw;
+        margin-top: 60vh;
+    }
+    
+    .이미지2 {
+        margin-left: 33vw;
+        width: 48vw;
+        margin-top: 45.5vh;
+    }
+    
+    .이미지3 {
+        margin-left: 21.5vw;
+        width: 48vw;
+        margin-top: 55vh;
+    }
+    
+    .이미지4 {
+        margin-left: 10vw;
+        width: 48vw;
+        margin-top: 64.5vh;
+    }
+    
+
+}
+
+@media screen and (max-width: 750px) {
+    
+    body {
+        background-size : 124vw;
+    }
+
+    .이미지1 {
+        width: 90vw;
+    }
+    
+    .이미지5 {
+        width: 42vw;
+        margin-top: 54vh;
+    }
+    
+    .이미지2 {
+        margin-left: 25vw;
+        width: 64vw;
+        margin-top: 45.5vh;
+    }
+    
+    .이미지3 {
+        margin-left: 13.5vw;
+        width: 64vw;
+        margin-top: 55vh;
+    }
+    
+    .이미지4 {
+        margin-left: 2vw;
+        width: 64vw;
+        margin-top: 64.5vh;
+    }
+
+}
