@@ -35,7 +35,7 @@ body {
 }
 
 .이미지1 {
-    height: 100vh !important;
+    height: 100vh;
     width: auto;
     right: 0;
 }
@@ -121,4 +121,63 @@ body {
 
 #img4:checked ~ .final-link {
     display: block;
+}
+
+@media screen and (max-width: 1100px) {
+    
+    body {
+        background-size : 70vw;
+    }
+
+    .이미지1 {
+        width: 80vw;
+        height: auto;
+        top: 0;
+    }
+    .이미지2 {
+        margin-left: 8vw;
+        width: 28vw;
+        margin-top: 12vh;
+    }
+    .이미지3 {
+        margin-left: 30vw;
+        width: 36vw;    
+        margin-top: 15vh;
+    }
+    .이미지4 {
+        margin-left: 60vw;
+        width: 36vw;    
+        margin-top: 54vh;
+    }
+    
+
+}
+
+@media screen and (max-width: 750px) {
+    
+    body {
+        background-size : 130vw;
+    }
+
+    .이미지1 {
+        width: 74vw;
+        height: auto;
+        top: 0;
+    }
+    .이미지2 {
+        margin-left: 8vw;
+        width: 32vw;
+        margin-top: 12vh;
+    }
+    .이미지3 {
+        margin-left: 28vw;
+        width: 48vw;    
+        margin-top: 15vh;
+    }
+    .이미지4 {
+        margin-left: 46vw;
+        width: 48vw;    
+        margin-top: 54vh;
+    }
+
 }
