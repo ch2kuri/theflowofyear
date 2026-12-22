@@ -35,7 +35,7 @@ body {
 }
 
 .이미지1 {
-    height: 100vh !important;
+    height: 100vh;
     width: auto;
     right: 0;
 }
@@ -92,4 +92,41 @@ body {
 
 #img2:checked ~ .final-link {
     display: block;
+}
+
+@media screen and (max-width: 1100px) {
+    
+    body {
+        background-size : 82vw;
+    }
+
+    .이미지1 {
+        right: 0;
+        width: 60vw;
+        height: auto;
+        margin-top: 17vh;
+    }
+    .이미지2 {
+        width: 38vw;
+    }
+    
+
+}
+
+@media screen and (max-width: 750px) {
+    
+    body {
+        background-size : 140vw;
+    }
+
+    .이미지1 {
+        right: 0;
+        width: 68vw;
+        height: auto;
+        margin-top: 30vh;
+    }
+    .이미지2 {
+        width: 48vw;
+    }
+
 }
