@@ -93,3 +93,36 @@ body {
 #img2:checked ~ .final-link {
     display: block;
 }
+
+@media screen and (max-width: 1100px) {
+    
+    body {
+        background-size : 60vw;
+    }
+
+    .이미지1 {
+        margin-left: 31vw;
+    }
+    
+    .이미지2 {
+        margin-left: 50vw;
+    }
+    
+
+}
+
+@media screen and (max-width: 750px) {
+    
+    body {
+        background-size : 100vw;
+    }
+
+    .이미지1 {
+        margin-left: 28vw;
+    }
+    
+    .이미지2 {
+        margin-left: 48vw;
+    }
+
+}
